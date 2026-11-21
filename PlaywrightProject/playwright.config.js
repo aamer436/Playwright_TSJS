@@ -17,7 +17,8 @@ const config=({
     actionTimeout:10*1000,
     navigationTimeout:30*1000,
     screenshot:'on',
-    trace:'on'
+    trace:'retain-on-failure' //by default off , On will generate trace for each test under the folder test-results.
+              //incase we want trace only failed tests, then use the value 'retain-on-failure'
   }
 });
 module.exports= config

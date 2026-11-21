@@ -9,8 +9,6 @@ test.only("Use playwright locators getByText,Role,Placeholder",async ({page})=>
     const allTitles=page.locator(".card-body b");
     const products = page.locator(".card-body");
     const productName="ZARA COAT 3";
-    const cartBtn=page.locator("[routerlink*='cart']");
-    const cartProductNames = page.locator(".cart li h3");
     await userName.fill("m.aamer436b@gmail.com");
     await password.fill("Rahulshetty@1234");
     await loginBtn.click()
