@@ -1,0 +1,38 @@
+import { test, expect } from '@playwright/test';
+
+test('test', async ({ page }) => {
+  await page.goto('https://aone-stage.aj-ex.com/');
+  await page.goto('https://auth-stage.aj-ex.com/realms/aone-stage/protocol/openid-connect/auth?client_id=aone-portal&redirect_uri=https%3A%2F%2Faone-stage.aj-ex.com%2Fauth_callback&response_type=code&scope=openid&state=38206e19921d47d9a7b674e0ae5081b5&code_challenge=ckbJRCOMJhBfcA9fsTFmlWlJODhLCWg4lAbou0476tA&code_challenge_method=S256&response_mode=query');
+  await page.getByRole('textbox', { name: 'Username or email' }).click();
+  await page.getByRole('textbox', { name: 'Username or email' }).fill('cs_01');
+  await page.getByRole('textbox', { name: 'Password' }).click();
+  await page.getByRole('textbox', { name: 'Password' }).fill('Test@012345678');
+  await page.getByRole('button', { name: 'Sign In' }).click();
+  await page.waitForTimeout(20000);
+  await page.goto('https://aone-stage.aj-ex.com/');
+  const page1Promise = page.waitForEvent('popup');
+  await page.getByRole('textbox', { name: 'Search or track...' }).fill('AJA900000147212');
+  const page1 = await page1Promise;
+  await page1.getByRole('button', { name: 'Details' }).click();
+  await page1.getByRole('button', { name: 'Resolve Address', exact: true }).click();
+  await page1.getByRole('button', { name: 'Resolve by Short Address' }).click();
+  await page1.getByRole('button', { name: 'Continue' }).click();
+  await page.waitForTimeout(5000);
+  await page1.getByRole('textbox', { name: 'Short Address', exact: true }).click();
+  await page1.getByRole('textbox', { name: 'Short Address', exact: true }).fill('JKUC4519');
+  await page1.getByRole('button', { name: 'Confirm' }).nth(1).click();
+  await page.waitForTimeout(5000);
+  await page1.locator(".green_btn").click({timeout:10000});
+  await page1.locator('#react-select-6-input').click();
+  await page1.getByRole('option', { name: 'Customer relocated' }).click();
+  await page1.getByRole('button', { name: 'Continue' }).click();
+  await page1.getByRole('button', { name: 'Send Payment Link' }).click();
+  await page1.getByRole('button', { name: 'Consignments' }).click();
+  await page1.getByRole('link', { name: 'Address Updates' }).click();
+  await page1.getByRole('textbox', { name: 'Tracking ID' }).click();
+  await page1.getByRole('textbox', { name: 'Tracking ID' }).fill('AJA900000147212');
+  await page1.getByRole('button', { name: 'Search' }).click();
+  await page1.getByText('REQUESTED', { exact: true }).click();
+  await page1.getByText('REQUESTED', { exact: true }).click();
+  await page1.pause();
+});
