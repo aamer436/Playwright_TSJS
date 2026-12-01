@@ -1,0 +1,75 @@
+{
+  "cookies": [
+    {
+      "name": "AUTH_SESSION_ID",
+      "value": "0b5bb47d-eb9b-4ad0-a7b1-f62eca61dce4.189a16df5a1f-40107",
+      "domain": "auth-stage.aj-ex.com",
+      "path": "/realms/aone-stage/",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "AUTH_SESSION_ID_LEGACY",
+      "value": "0b5bb47d-eb9b-4ad0-a7b1-f62eca61dce4.189a16df5a1f-40107",
+      "domain": "auth-stage.aj-ex.com",
+      "path": "/realms/aone-stage/",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "KEYCLOAK_IDENTITY",
+      "value": "eyJhbGciOiJIUzI1NiIsInR5cCIgOiAiSldUIiwia2lkIiA6ICJkNDI0YjA5Yi05YTMyLTQyNGYtYjlhOS03NTIzZjViNDNiMWIifQ.eyJleHAiOjE3OTYyNDU1NTEsImlhdCI6MTc5NjE1OTE1MSwianRpIjoiMDg5N2Y3MmMtNDU3Zi00YTc0LWE2YTMtMGYxM2Q3OTg1YmIyIiwiaXNzIjoiaHR0cHM6Ly9hdXRoLXN0YWdlLmFqLWV4LmNvbS9yZWFsbXMvYW9uZS1zdGFnZSIsInN1YiI6ImU5NzMwYTljLTI0ZGItNGMwOC05NGRmLWI4Y2RmZTkxYzg2MSIsInR5cCI6IlNlcmlhbGl6ZWQtSUQiLCJzZXNzaW9uX3N0YXRlIjoiMGI1YmI0N2QtZWI5Yi00YWQwLWE3YjEtZjYyZWNhNjFkY2U0Iiwic2lkIjoiMGI1YmI0N2QtZWI5Yi00YWQwLWE3YjEtZjYyZWNhNjFkY2U0Iiwic3RhdGVfY2hlY2tlciI6InZ3WDVZTFF6Qy1yOWo0QU5wN2d0azRJcnItNU9CeTVYYmdxbDQ1NmlGdWcifQ.6K27jsapuQGQiBQc0ThBZORQi4WnmzDsggnHwUS3yQY",
+      "domain": "auth-stage.aj-ex.com",
+      "path": "/realms/aone-stage/",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "KEYCLOAK_IDENTITY_LEGACY",
+      "value": "eyJhbGciOiJIUzI1NiIsInR5cCIgOiAiSldUIiwia2lkIiA6ICJkNDI0YjA5Yi05YTMyLTQyNGYtYjlhOS03NTIzZjViNDNiMWIifQ.eyJleHAiOjE3OTYyNDU1NTEsImlhdCI6MTc5NjE1OTE1MSwianRpIjoiMDg5N2Y3MmMtNDU3Zi00YTc0LWE2YTMtMGYxM2Q3OTg1YmIyIiwiaXNzIjoiaHR0cHM6Ly9hdXRoLXN0YWdlLmFqLWV4LmNvbS9yZWFsbXMvYW9uZS1zdGFnZSIsInN1YiI6ImU5NzMwYTljLTI0ZGItNGMwOC05NGRmLWI4Y2RmZTkxYzg2MSIsInR5cCI6IlNlcmlhbGl6ZWQtSUQiLCJzZXNzaW9uX3N0YXRlIjoiMGI1YmI0N2QtZWI5Yi00YWQwLWE3YjEtZjYyZWNhNjFkY2U0Iiwic2lkIjoiMGI1YmI0N2QtZWI5Yi00YWQwLWE3YjEtZjYyZWNhNjFkY2U0Iiwic3RhdGVfY2hlY2tlciI6InZ3WDVZTFF6Qy1yOWo0QU5wN2d0azRJcnItNU9CeTVYYmdxbDQ1NmlGdWcifQ.6K27jsapuQGQiBQc0ThBZORQi4WnmzDsggnHwUS3yQY",
+      "domain": "auth-stage.aj-ex.com",
+      "path": "/realms/aone-stage/",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "KEYCLOAK_SESSION",
+      "value": "aone-stage/e9730a9c-24db-4c08-94df-b8cdfe91c861/0b5bb47d-eb9b-4ad0-a7b1-f62eca61dce4",
+      "domain": "auth-stage.aj-ex.com",
+      "path": "/realms/aone-stage/",
+      "expires": 1796245551.298051,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "KEYCLOAK_SESSION_LEGACY",
+      "value": "aone-stage/e9730a9c-24db-4c08-94df-b8cdfe91c861/0b5bb47d-eb9b-4ad0-a7b1-f62eca61dce4",
+      "domain": "auth-stage.aj-ex.com",
+      "path": "/realms/aone-stage/",
+      "expires": 1796245551.298089,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    }
+  ],
+  "origins": [
+    {
+      "origin": "https://aone-stage.aj-ex.com",
+      "localStorage": [
+        {
+          "name": "aone:lastActiveAt",
+          "value": "1796159152974"
+        }
+      ]
+    }
+  ]
+}
