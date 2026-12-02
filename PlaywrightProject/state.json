@@ -45,7 +45,7 @@
       "value": "aone-stage/e9730a9c-24db-4c08-94df-b8cdfe91c861/0b5bb47d-eb9b-4ad0-a7b1-f62eca61dce4",
       "domain": "auth-stage.aj-ex.com",
       "path": "/realms/aone-stage/",
-      "expires": 1796245551.298051,
+      "expires": 1796283000,
       "httpOnly": false,
       "secure": true,
       "sameSite": "None"
@@ -55,7 +55,7 @@
       "value": "aone-stage/e9730a9c-24db-4c08-94df-b8cdfe91c861/0b5bb47d-eb9b-4ad0-a7b1-f62eca61dce4",
       "domain": "auth-stage.aj-ex.com",
       "path": "/realms/aone-stage/",
-      "expires": 1796245551.298089,
+      "expires": 1796283000,
       "httpOnly": false,
       "secure": true,
       "sameSite": "Lax"
